@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Persistent Preferences</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="list-area">
+      <h2>List</h2>
+      <ul id="colorList" class="list"></ul>
+    </section>
+
+    <aside class="prefs">
+      <h2>Preferences</h2>
+      <div class="field">
+        <label for="themeSelect">Theme:</label>
+        <select id="themeSelect">
+          <option value="light">light</option>
+          <option value="dark">dark</option>
+          <option value="pink">pink</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="styleSelect">List Style:</label>
+        <select id="styleSelect">
+          <option value="expanded">expanded</option>
+          <option value="compact">compact</option>
+          <option value="striped">striped</option>
+        </select>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
